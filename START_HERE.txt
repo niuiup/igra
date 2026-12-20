@@ -1,0 +1,11 @@
+AGRO TWIN — БЫСТРЫЙ СТАРТ
+
+1. Распакуйте архив.
+2. Загрузите содержимое папки agro_twin_site в корень репозитория GitHub.
+3. GitHub → Settings → Pages.
+4. Source: Deploy from a branch.
+5. Branch: main; Folder: / (root); Save.
+6. Откройте опубликованный адрес из раздела Pages.
+
+Важно: index.html и папка assets должны находиться рядом в корне репозитория.
+Не переименовывайте assets/images без изменения путей в index.html.
